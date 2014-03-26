@@ -1,0 +1,4 @@
+==Welcome to the Wiki of the ''Protection Profile for Application Software''==
+
+The [http://common-criteria.rhcloud.com/application/output/application.html live rendering] of the Protection Profile is hosted on OpenShift.  It is updated every minute based on the most recent push to GitHub.
+
