@@ -4,3 +4,12 @@
 The [http://common-criteria.rhcloud.com/application/output/application.html live rendering] of the Protection Profile is hosted on OpenShift.  It is updated every minute based on the most recent push to GitHub.
 
 ===How Can I Develop and Contribute?===
+First, install any development tools needed by your platform.
+* For Windows
+* For Mac OS X
+: Install XCode and the Command Line Tools package.  This requires an Apple Developer account; [http://kennethreitz.org/xcode-gcc-and-homebrew/ this site] provides info on installing the open source tools at no charge.
+* For Red Hat Enterprise Linux
+
+Second, clone the repo.
+
+Third ''instructions for committing here''
