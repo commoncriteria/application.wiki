@@ -5,11 +5,12 @@ The [http://common-criteria.rhcloud.com/application/output/application.html live
 
 ===How Can I Develop and Contribute?===
 First, install any development tools needed by your platform.
-* For Windows
-* For Mac OS X
-: Install XCode and the Command Line Tools package.  This requires an Apple Developer account; [http://kennethreitz.org/xcode-gcc-and-homebrew/ this site] provides info on installing the open source tools at no charge.
-* For Red Hat Enterprise Linux
-
+; For Windows
+Jason plz help.
+; For Mac OS X
+: Install XCode and the Command Line Tools package.  This requires an Apple Developer account. However, [http://kennethreitz.org/xcode-gcc-and-homebrew/ this site] provides info on installing the open source tools at no charge.
+; For Red Hat Enterprise Linux
+: This should work out-of-the-box with most basic installations.  If not, install <tt>git<tt> using yum.
 Second, clone the repo.
 
 Third ''instructions for committing here''
