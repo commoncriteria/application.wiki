@@ -12,5 +12,6 @@ First, install any development tools needed by your platform.
 ; For Red Hat Enterprise Linux
 : This should work out-of-the-box with most basic installations.  If not, install <code>git</code> using yum.
 Second, clone the repo.
+'git clone https://github.com/commoncriteria/application.git'
 
 Third ''instructions for committing here''
