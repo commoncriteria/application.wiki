@@ -6,7 +6,7 @@ The [http://common-criteria.rhcloud.com/application/output/application.html live
 ===How Can I Develop and Contribute?===
 First, install any development tools needed by your platform.
 ; For Windows
-: Download the latest [http://git-scm.com/download/win Git Client] for Windows. Additionally it will be useful to have a decent XML Editor. [http://www.oxygenxml.com/ Oxygen] is one option. A free open source alternative is [http://xmlnotepad.codeplex.com/ XML Notepad] which works well but does require the .NET 2.0 Framework to be installed. 
+: Download the latest [http://git-scm.com/download/win Git Client] for Windows. Additionally it would be useful to have a decent XML Editor. [http://www.oxygenxml.com/ Oxygen] is one option. A free open source alternative is [http://xmlnotepad.codeplex.com/ XML Notepad] which works well but does require the .NET 2.0 Framework to be installed. 
 ; For Mac OS X
 : Install XCode and the Command Line Tools package.  This requires an Apple Developer account. However, [http://kennethreitz.org/xcode-gcc-and-homebrew/ this site] provides info on installing the open source tools at no charge.
 ; For Red Hat Enterprise Linux
