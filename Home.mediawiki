@@ -8,7 +8,7 @@ First, install any development tools needed by your platform.
 ; For Windows
 : Download the latest [http://git-scm.com/download/win Git Client] for Windows. Additionally it would be useful to have a decent XML Editor. [http://www.oxygenxml.com/ Oxygen] is one option. A free open source alternative is [http://xmlnotepad.codeplex.com/ XML Notepad] which works well but does require the .NET 2.0 Framework to be installed. 
 ; For Mac OS X
-: Install XCode, and possibly also the Command Line Tools package.  XCode is available on the Mac App store.  Instructions for installing the Command Line Tools package (dependent on version of Mac OS X) are provided inside XCode.  [http://kennethreitz.org/xcode-gcc-and-homebrew/ This site] also provides info on installing the open source tools, though these are not the Apple-supported versions.
+: Install [https://developer.apple.com/xcode/downloads/ XCode], and possibly also the Command Line Tools package.  XCode is available on the Mac App store.  Instructions for installing the Command Line Tools package (dependent on version of Mac OS X) are provided inside XCode.  [http://kennethreitz.org/xcode-gcc-and-homebrew/ This site] also provides info on installing the open source tools, though these are not the Apple-supported versions.
 ; For Red Hat Enterprise Linux
 : This should work out-of-the-box with most basic installations.  If not, install <code>git</code> using yum.
 Second, clone the repo.
