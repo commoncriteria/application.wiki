@@ -10,6 +10,10 @@ Section 5.1. Note that this uses almost no requirements from the existing CC par
 
 Section 5.1. The assurance activities are not written properly. The last validators workshop emphasized that each assurance activity should have something for the TSS, something for the guidance documentation, as well as the testing activities.
 
+## Application Software
+Isn't "Application Software" == "Application"?
+
+
 ## Least Privilege
 Section 5.1, FDP_DEC_EXT.1.3.: Should Applications be required to provide justification for seeking privileged resources?
 
