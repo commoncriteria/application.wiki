@@ -46,7 +46,7 @@ It is updated every minute based on the most recent push to GitHub.
 5. Make Project:
 : Build the code from within the project directory using the <code>make</code> command.  If everything built successfully there should be three html files within the output directory.
 
-5. Commit changes:
+6. Commit changes:
 
 : <code>git add [changed files]</code><br/>
 : <code>git rm [files to delete]</code> -- [[use with caution as this will delete local and remote copies]]<br/>
