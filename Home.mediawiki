@@ -43,6 +43,9 @@ It is updated every minute based on the most recent push to GitHub.
 
 : You're on your own here.  See [http://git-scm.com/book/en/Git-Basics-Working-with-Remotes Git Basics - Working with Remotes] for a summary of basic commands.
 
+5. Make Project:
+: Build the code from within the project directory using the <code>make</code> command.  If everything built successfully there should be three html files within the output directory.
+
 5. Commit changes:
 
 : <code>git add [changed files]</code><br/>
