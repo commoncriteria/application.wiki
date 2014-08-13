@@ -9,8 +9,8 @@ It is updated every minute based on the most recent push to GitHub.
 
 ===How Can I Develop and Contribute?===
 
-1. Install any development tools needed by your platform:
-2. Install the pre-commit git hooks which will check that all commits have a column width of less then 100 chars. This will help keeping the formatting looking good on the github web site. You need to run install_hooks.sh to install the hooks into the .git/hooks folder.
+:1. Install any development tools needed by your platform:
+:2. Install the pre-commit git hooks which will check that all commits have a column width of less then 100 chars. This will help keeping the formatting looking good on the github web site. You need to run install_hooks.sh to install the hooks into the .git/hooks folder.
 
 ; For Windows
 : Download the latest [http://git-scm.com/download/win Git Client] for Windows. Additionally it would be useful to have a decent XML Editor. [http://www.oxygenxml.com/ Oxygen] is one option. A free open source alternative is [http://xmlnotepad.codeplex.com/ XML Notepad] which works well but does require the .NET 2.0 Framework to be installed. 
