@@ -4,6 +4,7 @@
 A live rendering of the Protection Profile, hosted on OpenShift, is available in:
 : [http://common-criteria.rhcloud.com/application/output/application.html Traditional Form] 
 : [http://common-criteria.rhcloud.com/application/output/application.html?appendicize=on Traditional Form w/ Traditional Appendices] 
+: [http://common-criteria.rhcloud.com/application/output/application.html?expand=on Traditional Form w/ Assurance Activities Expanded]
 : [http://common-criteria.rhcloud.com/application/output/application-table.html Tabular Form]  
 
 It is updated every minute based on the most recent push to GitHub.
