@@ -2,10 +2,10 @@
 
 ===Where's the Current Document?===
 A live rendering of the Protection Profile, hosted on OpenShift, is available in several forms:
-** [http://common-criteria.rhcloud.com/application/output/application.html Traditional Form] 
-** [http://common-criteria.rhcloud.com/application/output/application.html?expand=on Traditional Form w/ Assurance Activities Expanded]
-** [http://common-criteria.rhcloud.com/application/output/application-table.html Tabular Form]  
-** [http://common-criteria.rhcloud.com/application/output/application-table-reqs.html Simplified, Requirements-only Form] (easiest for quick scoping) 
+* [http://common-criteria.rhcloud.com/application/output/application.html Traditional Form] 
+* [http://common-criteria.rhcloud.com/application/output/application.html?expand=on Traditional Form w/ Assurance Activities Expanded]
+* [http://common-criteria.rhcloud.com/application/output/application-table.html Tabular Form]  
+* [http://common-criteria.rhcloud.com/application/output/application-table-reqs.html Simplified, Requirements-only Form] (easiest for quick scoping) 
 
 It is updated every minute based on the most recent push to GitHub.
 
