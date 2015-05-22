@@ -9,6 +9,10 @@ A live rendering of the Protection Profile, hosted on OpenShift, is available in
 
 It is updated every minute based on the most recent push to GitHub.
 
+===Schema for Evaluation Results==
+Evaluations outside the formal Common Criteria (e.g for non-IA products) must capture evaluation results in a common format in order to support reciprocity.  To support the Federal CIO Council's Mobile Technology Tiger Team, [Schema a schema is under development] to capture evaluation results of mobile apps.
+
+
 ===How Can I Develop and Contribute?===
 
 :1. Install any development tools needed by your platform:
