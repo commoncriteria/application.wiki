@@ -9,16 +9,13 @@ __NOTOC__
 
 ==Essential Elements==
 The list below represents a working draft of items to include in the schema.  It leverages the excellent ''Sample Mobile App Security Vetting Reciprocity Report'' provided in the Proposed Concept of Operations Supporting Reciprocity (22 Dec 2014).  This wiki representation should translate directly into a formal XML schema.
-* use of any random bit generators 
-[https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FCS_RBG_EXT.1.1 FCS_RBG_EXT.1.1]
+* [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FCS_RBG_EXT.1.1 FCS_RBG_EXT.1.1]use of any random bit generators 
 ** attribute: parameters and API used 
-* list of any credentials stored/used
-[https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FCS_STO_EXT.1.1 FCS_STO_EXT.1.1]
+* [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FCS_STO_EXT.1.1 FCS_STO_EXT.1.1] list of any credentials stored/used
 ** attribute: where they are stored 
-* list of hardware resources used
-[https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FDP_DEC_EXT.1.1 FDP_DEC_EXT.1.1]
-* list of sensitive information repositories
-[https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FDP_DEC_EXT.1.2 FDP_DEC_EXT.1.2]
+* [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FDP_DEC_EXT.1.1 FDP_DEC_EXT.1.1] list of hardware resources used
+* [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FDP_DEC_EXT.1.2 FDP_DEC_EXT.1.2] list of sensitive information repositories
+
 
 
 
