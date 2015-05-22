@@ -26,6 +26,8 @@ The list below represents a working draft of items to include in the schema.  It
 * [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FDP_DEC_EXT.1.4 FDP_DEC_EXT.1.4] - list of all non-user driven communications to servers
 * [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FDP_DEC_EXT.1.4 FDP_DEC_EXT.1.4] - list of any ports that the app opens, in order to respond to communications
 * [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FDP_DEC_EXT.1.5 FDP_DEC_EXT.1.5] - list of any PII transmitted
+* [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FTP_DIT_EXT.1.1 FTP_DIT_EXT.1.1] - protection of network transmissions
+** encrypted, not encrypted, sensitive
 * [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FDP_DAR_EXT.1.1 FDP_DAR_EXT.1.1] - list of data/files stored
 ** attribute: encryption status/method
 * [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FMT_MEC_EXT.1.1 FMT_MEC_EXT.1.1] - list of any configuration options
@@ -34,5 +36,5 @@ The list below represents a working draft of items to include in the schema.  It
 ** attribute: permissions
 * [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FPT_TUD_EXT.1.4 FPT_TUD_EXT.1.4] - list of any binary code downloaded by app / self modification
 * [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FPT_LIB_EXT.1.1 FPT_LIB_EXT.1.1] - list of 3rd party libraries included with app
-* [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FTP_DIT_EXT.1.1
+
 
