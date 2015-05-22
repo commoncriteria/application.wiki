@@ -9,6 +9,13 @@ __NOTOC__
 
 ==Essential Elements==
 The list below represents a working draft of items to include in the schema.  It leverages the excellent ''Sample Mobile App Security Vetting Reciprocity Report'' provided in the Proposed Concept of Operations Supporting Reciprocity (22 Dec 2014).  This wiki representation should translate directly into a formal XML schema.
+*  [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#ALC_CMC.1.1C ALC_CMC.1.1C] - reference identifier for app
+** name
+** version
+** description
+** platform
+** SWID tags (optional)
+** hash (optional)
 * [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FCS_RBG_EXT.1.1 FCS_RBG_EXT.1.1] - use of any random bit generators 
 ** attribute: parameters and API used 
 * [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FCS_STO_EXT.1.1 FCS_STO_EXT.1.1] - list of any credentials stored/used
@@ -27,4 +34,5 @@ The list below represents a working draft of items to include in the schema.  It
 ** attribute: permissions
 * [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FPT_TUD_EXT.1.4 FPT_TUD_EXT.1.4] - list of any binary code downloaded by app / self modification
 * [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FPT_LIB_EXT.1.1 FPT_LIB_EXT.1.1] - list of 3rd party libraries included with app
+* [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#FTP_DIT_EXT.1.1
 
