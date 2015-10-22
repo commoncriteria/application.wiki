@@ -4,9 +4,9 @@ __NOTOC__
 ===Top-level requirements===
 * The elements of the schema must be sufficient to capture the information needed in a reciprocity report, and may capture additional information.
 * A stylesheet will need to be developed alongside the schema, to demonstrate at least one style of reciprocity report.  Different organizations may customize the stylesheet to meet their needs, but a common schema is necessary to capture the essential data.  The goal is to achieve look-and-feel similar or identical to the worksheet developed by MAVSWG.
-** [http://common-criteria.rhcloud.com/application/output/application-vetting-report-sample.html EARLY DRAFT rendering] of an example report, using stylesheet
+** [http://common-criteria.rhcloud.com/application/output/application-vetting-report-sample.html DRAFT rendering] of an example report, using stylesheet and schema
 
-* Each general area of the schema should correspond to [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm Requirements for Vetting Mobile Apps from the Protection Profile for Application Software].  If there is security-relevant reporting that is not contained in the Protection Profile, then the Protection Profile should be revised appropriately.  The schema can be revised ahead of the Protection Profile.
+* Each general area of the schema should correspond to [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm Requirements for Vetting Mobile Apps from the Protection Profile for Application Software].  The schema may of course need to contain security-relevant reporting that is not contained in the Protection Profile.  Often, but not always, this should also indicate future changes for the Protection Profile.
 * Mobile app vetting tool vendors must be able to validate their output against the schema.  
 
 ==Essential Elements==
