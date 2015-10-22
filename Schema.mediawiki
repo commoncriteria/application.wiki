@@ -10,7 +10,9 @@ __NOTOC__
 * Mobile app vetting tool vendors must be able to validate their output against the schema.  
 
 ==Essential Elements==
-The list below represents a working draft of items to include in the schema.  It leverages the excellent ''Sample Mobile App Security Vetting Reciprocity Report'' provided in the Proposed Concept of Operations Supporting Reciprocity (22 Dec 2014).  This wiki representation should translate into a formal XML schema.
+The list below represents a working draft of items to include in the schema.  Collection of the data below should enable analysts to create output similar to the ''Sample Mobile App Security Vetting Reciprocity Report'' provided in the Proposed Concept of Operations Supporting Reciprocity (22 Dec 2014).  
+
+
 *  [https://www.niap-ccevs.org/pp/pp_app_v1.1_table-reqs.htm#ALC_CMC.1.1C ALC_CMC.1.1C] - reference identifier for app
 ** name
 ** version
