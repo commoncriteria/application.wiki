@@ -1,5 +1,5 @@
 __NOTOC__ 
-==Brainstorming Area for XML Schema==
+==XML Schema and Stylesheet Development Area==
 
 ===Top-level requirements===
 * The elements of the schema must be sufficient to capture the information needed in a reciprocity report, and may capture additional information.
