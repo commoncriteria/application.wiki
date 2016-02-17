@@ -2,8 +2,7 @@ __NOTOC__
 
 ==Welcome to the Wiki of the ''Protection Profile for Application Software''==
 
-===Where's the Current Document?===
-A live rendering of the Protection Profile, hosted on OpenShift, is available in several forms:
+A live rendering of the latest draft of the Protection Profile, hosted on OpenShift, is available in several forms:
 * [http://common-criteria.rhcloud.com/application/output/application.html Traditional Form] 
 * [http://common-criteria.rhcloud.com/application/output/application.html?expand=on Traditional Form w/ Assurance Activities Expanded]
 * [http://common-criteria.rhcloud.com/application/output/application-table.html Tabular Form]  
