@@ -62,4 +62,7 @@ Evaluations against the PP, but outside the formal Common Criteria (e.g for non-
 : <code>git commit</code> -- updates local repository; prompts for change comments
 : <code>git push origin master</code> -- updates remote repository; prompts for password
 
+Note:
+If Transforms need to be updated, cd into the Transforms folder of the application folder and do a <code>git pull origin master</code> from that location.
+
 That's it.  Go forth and do good things...
